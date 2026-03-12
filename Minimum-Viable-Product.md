@@ -1,12 +1,10 @@
-# Minimum Viable Product
-
-## Essential Items
+# Essential Items
 * Slot machine mechanics
 * Money tracking
 * Scaling requirements (debt)
 * Seeding(?)
 
-## Enhancement Items
+# Enhancement Items
 * Item shop
 * Events (e.g. boss characters)
 * Pity mechanics
