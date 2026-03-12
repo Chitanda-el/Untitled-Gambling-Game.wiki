@@ -1,6 +1,6 @@
 Welcome to the _Untitled Gambling Game_ (_UGG_) wiki!
 
-Description:
+# Description
 _Untitled Gambling Game_ is a single-player, rogue-like video game featuring a slot machine in
 which the player gambles their remaining fortune to pay off their increasingly large debts
 acquired as the player character attempts to satisfy their avarice.
